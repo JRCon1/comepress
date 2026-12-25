@@ -1086,6 +1086,13 @@ export function Workspace({ view = "convert" }: { view?: View }) {
           <div>
             <button onClick={() => setModal("privacy")}>Privacy</button>
             <Link to="/help">Help center</Link>
+            <a
+              href="https://www.linkedin.com/in/jrconcep"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              from JR Concepcion
+            </a>
             <span>© {new Date().getFullYear()} ComePress</span>
           </div>
         </footer>
