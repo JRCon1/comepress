@@ -1,0 +1,4 @@
+// Read by the build, which adds the entry point, assets and compatibility settings.
+{
+  "name": "comepress",
+}
